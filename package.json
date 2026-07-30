@@ -1,0 +1,11 @@
+{
+  "name": "agentos-toy-repo",
+  "version": "1.0.0",
+  "description": "Small string utilities library used as a test bed for the AgentOS developer agent.",
+  "type": "module",
+  "main": "src/stringUtils.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
