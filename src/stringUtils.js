@@ -18,7 +18,9 @@ export function capitalize(str) {
  */
 export function truncate(str, maxLength) {
   if (str.length <= maxLength) return str;
-  return str.slice(0, maxLength) + "...";
+  const ellipsis = "...";
+  if (maxLength <= ellipsis.length) return ellipsis.slice(0, maxLength);
+  return str.slice(0, maxLength - ellipsis.length) + ellipsis;
 }
 
 /**
